@@ -1,0 +1,20 @@
+ProductID,ProductName,Category,UnitCost,ListPrice,UnitOfMeasure
+P01,Whole Fryer Chicken,Fresh Poultry,32.00,41.50,Case
+P02,Bone-In Chicken Breast,Fresh Poultry,38.50,49.00,Case
+P03,Boneless Chicken Breast,Fresh Poultry,52.00,66.50,Case
+P04,Chicken Thighs,Fresh Poultry,29.00,37.00,Case
+P05,Chicken Drumsticks,Fresh Poultry,27.50,35.00,Case
+P06,Chicken Wings,Fresh Poultry,46.00,61.00,Case
+P07,IQF Chicken Tenders,Frozen Poultry,58.00,74.00,Case
+P08,IQF Chicken Breast Fillets,Frozen Poultry,55.00,70.50,Case
+P09,Frozen Chicken Nuggets (Bulk),Frozen Poultry,34.00,44.00,Case
+P10,Frozen Chicken Patties,Frozen Poultry,36.50,47.00,Case
+P11,Breaded Chicken Tenders,Prepared & Value-Added,49.00,64.00,Case
+P12,Grilled Chicken Strips,Prepared & Value-Added,51.00,67.00,Case
+P13,Popcorn Chicken,Prepared & Value-Added,42.00,55.50,Case
+P14,Buffalo Wing Bites,Prepared & Value-Added,44.50,58.00,Case
+P15,Portion-Controlled Chicken Breast 6oz,Deli & Portion Control,40.00,52.00,Case
+P16,Portion-Controlled Chicken Breast 8oz,Deli & Portion Control,47.00,60.50,Case
+P17,Rotisserie-Ready Whole Chicken,Deli & Portion Control,33.50,43.00,Case
+P18,40lb Bulk Wing Case,Foodservice Bulk Packs,62.00,79.00,Case
+P19,40lb Bulk Tender Case,Foodservice Bulk Packs,68.00,87.00,Case

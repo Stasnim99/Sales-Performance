@@ -1,0 +1,27 @@
+CustomerID,CustomerName,CustomerType,Region,State,City
+C001,Prairie Fresh Grocers,Retail Grocery,Midwest,IL,Chicago
+C002,Heartland Wholesale Foods,Wholesale Distributor,Midwest,OH,Columbus
+C003,Lakeside QSR Group,Foodservice/QSR,Midwest,WI,Milwaukee
+C004,Midwest Club Supply,Club Store,Midwest,IN,Indianapolis
+C005,Cornbelt Grocers Co-op,Retail Grocery,Midwest,IA,Des Moines
+C024,Ohio Valley Foodservice,Foodservice/QSR,Midwest,OH,Cincinnati
+C025,Tri-State Grocery Partners,Retail Grocery,Midwest,MO,Kansas City
+C006,Southfork Foodservice Distributors,Wholesale Distributor,Southeast,GA,Atlanta
+C007,Palmetto Grocery Group,Retail Grocery,Southeast,SC,Charleston
+C008,Gulf Coast QSR Partners,Foodservice/QSR,Southeast,LA,New Orleans
+C009,Sunbelt Club Warehouse,Club Store,Southeast,FL,Orlando
+C010,Piedmont Fresh Markets,Retail Grocery,Southeast,NC,Charlotte
+C026,Coastal Carolina Wholesale,Wholesale Distributor,Southeast,NC,Raleigh
+C011,Rivertown Grocery Alliance,Retail Grocery,Northeast,PA,Philadelphia
+C012,Empire Foodservice Co.,Foodservice/QSR,Northeast,NY,Albany
+C013,New England Wholesale Foods,Wholesale Distributor,Northeast,CT,Hartford
+C014,Bay State Club Supply,Club Store,Northeast,MA,Boston
+C015,Desert Ridge Distributors,Wholesale Distributor,Southwest,AZ,Phoenix
+C016,Lone Star QSR Group,Foodservice/QSR,Southwest,TX,Dallas
+C017,Rio Grande Grocery Co.,Retail Grocery,Southwest,TX,San Antonio
+C018,Canyon Club Warehouse,Club Store,Southwest,NM,Albuquerque
+C019,Pacific Fresh Grocers,Retail Grocery,West,CA,Sacramento
+C020,Cascade Foodservice Partners,Foodservice/QSR,West,WA,Seattle
+C021,Golden State Wholesale,Wholesale Distributor,West,CA,Los Angeles
+C022,Summit Club Supply,Club Store,West,CO,Denver
+C023,Sierra Fresh Markets,Retail Grocery,West,NV,Reno
