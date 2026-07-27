@@ -9,7 +9,7 @@ sales figures, and product details are not real.
 
 The working copy of `sales performance.pbix` and its source CSVs live on an
 **on-premises** company file server (a mapped network drive), not in cloud storage like
-OneDrive or SharePoint. This GitHub repo is a snapshot of those files for
+OneDrive or SharePoint. This GitHub repo is a snapshot of those files for 
 portfolio/sharing purposes. If you want the report to refresh against live data rather
 than the CSVs bundled here, you'd need network/VPN access to that on-prem share, and if
 it were ever published to the Power BI Service, scheduled refresh would require an
